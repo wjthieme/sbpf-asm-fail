@@ -1,0 +1,20 @@
+[package]
+name         = "sbpf-asm-fail-tests"
+description  = "LiteSVM integration tests for the sbpf-asm-fail program."
+version      = "0.1.0"
+edition      = "2021"
+publish      = false
+
+[lib]
+path = "test/lib.rs"
+
+[dev-dependencies]
+litesvm                 = { version = "0.11" }
+solana-instruction      = { version = "3" }
+solana-keypair          = { version = "3" }
+solana-message          = { version = "3" }
+solana-native-token     = { version = "3" }
+solana-pubkey           = { version = "4" }
+solana-signature        = { version = "3", features = ["rand"] }
+solana-signer           = { version = "3" }
+solana-transaction      = { version = "3" }
